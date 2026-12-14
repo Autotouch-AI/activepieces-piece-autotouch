@@ -1,6 +1,6 @@
 {
   "name": "activepieces-piece-autotouch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Activepieces community piece for Autotouch: search, create, update, and manage leads and companies via the Autotouch API.",
   "keywords": [
     "activepieces",
